@@ -13,6 +13,9 @@
 
 ## WezTerm説明書
 
+| 対象ファイル | 概要 |
+| :--- | :--- |
+
 ## 版本一覧
 
 | 版本号 | 統一資源位置指定子 |
@@ -36,6 +39,9 @@
 ## Installation
 
 ## WezTerm Documents
+
+| Target File | Description |
+| :--- | :--- |
 
 ## Version List
 
