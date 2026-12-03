@@ -17,6 +17,8 @@
 
 ## 利用許諾
 
+[CC0 1.0 Universal](./license.txt)。全権留保せず。自己責任で使用せよ、保証なし。
+
 # WezTerm Configuration
 
 ## Table of Contents
@@ -33,3 +35,7 @@
 ## Version List
 
 ## License
+
+[CC0 1.0 Universal](./license.txt). No rights reserved. Use at your own risk, no warranty.
+
+<!-- CC0 1.0 UNIVERSAL. NO RIGHTS RESERVED. USE AT YOUR OWN RISK, NO WARRANTY. -->
