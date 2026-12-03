@@ -1,6 +1,6 @@
-[日本語](#weztermの設定)｜[English](#wezterm-configuration)
+[日本語](#wezterm設定)｜[English](#wezterm-configuration)
 
-# WezTermの設定
+# WezTerm設定
 
 ## 目次
 
