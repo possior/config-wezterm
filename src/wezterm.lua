@@ -56,3 +56,5 @@ configuration.keys = {
 }
 
 return configuration
+
+-- CC0. NO RIGHTS RESERVED. USE AT YOUR OWN RISK, NO WARRANTY.
