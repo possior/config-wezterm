@@ -41,6 +41,14 @@ local config = wezterm.config_builder()
 return config
 ```
 
+以下のLuaスクリプトは、設定ファイルに変更が有った時に自動でその設定を再読み込みする`automatically_reload_config`設定を設定する。
+
+- WezTerm公式説明書：[`automatically_reload_config`](https://wezterm.org/config/lua/config/automatically_reload_config.html)。
+
+```Lua
+config.automatically_reload_config = true
+```
+
 以下のLuaスクリプトは、`colors`設定で色彩を設定する。16色の基調色を`colors.ansi`と`colors.brights`により定義する。背景色を`background`で、前面色を`foreground`で定義する。最後に`colors`設定を`config`オブジェクトに格納する。
 
 - WezTerm公式説明書：[`colors`](https://wezterm.org/config/lua/config/colors.html)。
@@ -94,6 +102,14 @@ The Lua script below stores the configuration builder object in the `config` var
 local config = wezterm.config_builder()
 -- Input the WezTerm settings in the configuration builder object.
 return config
+```
+
+The Lua script below configures the setting `automatically_reload_config` that automatically reloads configuration when there is change in the configuration file(s).
+
+- WezTerm official document: [`automatically_reload_config`](https://wezterm.org/config/lua/config/automatically_reload_config.html).
+
+```Lua
+config.automatically_reload_config = true
 ```
 
 The Lua script below configures the colors in the setting `colors`. This defines the 16 basic colors by `colors.ansi` and `colors.brights`. This defines the background as `background` and foreground as `foreground`. Finally, it stores the setting `colors` in the `config` object.
