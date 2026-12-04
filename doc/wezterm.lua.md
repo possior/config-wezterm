@@ -41,7 +41,7 @@ local config = wezterm.config_builder()
 return config
 ```
 
-以下のLuaスクリプトは、`colors`設定で外観の色彩を設定する。
+以下のLuaスクリプトは、`colors`設定で色彩を設定する。
 
 ```Lua
 local colors = {}
@@ -93,7 +93,7 @@ local config = wezterm.config_builder()
 return config
 ```
 
-The Lua script below configures the colors in appearance in the setting `colors`.
+The Lua script below configures the colors in the setting `colors`.
 
 ```Lua
 local colors = {}
