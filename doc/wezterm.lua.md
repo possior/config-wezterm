@@ -41,7 +41,7 @@ local config = wezterm.config_builder()
 return config
 ```
 
-以下のLuaスクリプトは、`colors`設定で色彩を設定する。
+以下のLuaスクリプトは、`colors`設定で色彩を設定する。16色の基調色を`colors.ansi`と`colors.brights`により定義する。背景色を`background`で、前面色を`foreground`で定義する。最後に`colors`設定を`config`オブジェクトに格納する。
 
 - WezTerm公式説明書：[`colors`](https://wezterm.org/config/lua/config/colors.html)。
 - WezTerm公式説明書：[`Colors & Appearance`](https://wezterm.org/config/appearance.html)。
@@ -96,7 +96,7 @@ local config = wezterm.config_builder()
 return config
 ```
 
-The Lua script below configures the colors in the setting `colors`.
+The Lua script below configures the colors in the setting `colors`. This defines the 16 basic colors by `colors.ansi` and `colors.brights`. This defines the background as `background` and foreground as `foreground`. Finally, it stores the setting `colors` in the `config` object.
 
 - WezTerm official document: [`colors`](https://wezterm.org/config/lua/config/colors.html).
 - WezTerm official document: [`Colors & Appearance`](https://wezterm.org/config/appearance.html).
