@@ -31,6 +31,12 @@ local wezterm = require("wezterm")
 local action = wezterm.action
 ```
 
+以下のLuaスクリプトは、設定構築オブジェクトを`config`変数に格納する。
+
+```Lua
+local config = wezterm.config_builder()
+```
+
 # WezTerm Document
 
 ## Default Configuration File
@@ -60,6 +66,12 @@ The Lua script below stores the `wezterm.action` helper in the `action` variable
 
 ```Lua
 local action = wezterm.action
+```
+
+The Lua script below stores the configuration builder object in the `config` variable.
+
+```Lua
+local config = wezterm.config_builder()
 ```
 
 <!-- CC0. NO RIGHTS RESERVED. USE AT YOUR OWN RISK, NO WARRANTY. -->
