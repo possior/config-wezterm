@@ -4,8 +4,10 @@ local action = wezterm.action
 local config = wezterm.config_builder()
 
 local colors = {}
-colors.ansi = {"#000000", "#001F00", "#002F00", "#003F00", "#004F00", "#005F00", "#006F00", "#007F00"}
+colors.ansi = {"#000F00", "#001F00", "#002F00", "#003F00", "#004F00", "#005F00", "#006F00", "#007F00"}
 colors.brights = {"#008F00", "#009F00", "#00AF00", "#00BF00", "#00CF00", "#00DF00", "#00EF00", "#00FF00"}
+colors.background = colors.ansi[1]
+colors.foreground = colors.brights[8]
 
 config.colors = colors
 
