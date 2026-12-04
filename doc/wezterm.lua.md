@@ -23,6 +23,14 @@ return config
 local wezterm = require("wezterm")
 ```
 
+以下のLuaスクリプトは、`wezterm.action`ヘルパーを`action`変数に格納する。
+
+- WezTerm公式説明書：[`wezterm.action`](https://wezterm.org/config/lua/wezterm/action.html)。
+
+```Lua
+local action = wezterm.action
+```
+
 # WezTerm Document
 
 ## Default Configuration File
@@ -44,6 +52,14 @@ The Lua script below loads the `wezterm` module and stores it in the `wezterm` v
 
 ```Lua
 local wezterm = require("wezterm")
+```
+
+The Lua script below stores the `wezterm.action` helper in the `action` variable.
+
+- WezTerm official document: [`wezterm.action`](https://wezterm.org/config/lua/wezterm/action.html).
+
+```Lua
+local action = wezterm.action
 ```
 
 <!-- CC0. NO RIGHTS RESERVED. USE AT YOUR OWN RISK, NO WARRANTY. -->
