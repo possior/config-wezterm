@@ -16,4 +16,4 @@ The Lua script below loads the `wezterm` module and stores it in the `wezterm` v
 local wezterm = require("wezterm")
 ```
 
-<!-- CC0 1.0 UNIVERSAL. NO RIGHTS RESERVED. USE AT YOUR OWN RISK, NO WARRANTY. -->
+<!-- CC0. NO RIGHTS RESERVED. USE AT YOUR OWN RISK, NO WARRANTY. -->
