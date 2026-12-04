@@ -33,6 +33,7 @@ cd "$HOME/.config/wezterm"; chmod +x installer.sh; ./installer.sh
 
 | 対象ファイル | 概要 |
 | :--- | :--- |
+| [`wezterm.lua`](./doc/wezterm.lua.md) | WezTermの標準設定ファイル。 |
 
 ## 版本一覧
 
@@ -78,6 +79,7 @@ cd "$HOME/.config/wezterm"; chmod +x installer.sh; ./installer.sh
 
 | Target File | Description |
 | :--- | :--- |
+| [`wezterm.lua`](./doc/wezterm.lua.md) | WezTerm's default configuration file. |
 
 ## Version List
 
