@@ -2,16 +2,37 @@
 
 # WezTerm説明書
 
+## 標準設定ファイル
+
+WezTermは標準で`$HOME/.config/wezterm/wezterm.lua`ファイルを設定ファイルとして読み込む。このパスは`WEZTERM_CONFIG_FILE`環境変数により変更できる。
+
+以下のLuaスクリプトは、`src`ディレクトリ内の`wezterm.lua`設定ファイルを読み込み、それを`config`変数に格納して、これを出力する。
+
+```Lua
+local config = require 'src.wezterm'
+return config
+```
+
 以下のLuaスクリプトは、`wezterm`モジュールを読み込み、それを`wezterm`変数に格納する。`wezterm`モジュールを読み込むことで、設定ファイルからWezTermの設定を管理できるようになる。
 
 - WezTerm公式説明書：[`wezterm` module](https://wezterm.org/config/lua/wezterm/index.html)。
 
 ```Lua
--- https://wezterm.org/config/lua/wezterm/index.html
 local wezterm = require("wezterm")
 ```
 
 # WezTerm Document
+
+## Default Configuration File
+
+WezTerm loads the `$HOME/.config/wezterm/wezterm.lua` file as the configuration file by default. You can change this path by the `WEZTERM_CONFIG_FILE` environmental variable.
+
+The Lua script below loads the `wezterm.lua` configuration file in the `src` directory, stores its contents in the `config` variable, and outputs it.
+
+```Lua
+local config = require 'src.wezterm'
+return config
+```
 
 The Lua script below loads the `wezterm` module and stores it in the `wezterm` variable. By loading the `wezterm` module, you can control the WezTerm configuration from your configuration file.
 
