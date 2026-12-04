@@ -15,3 +15,5 @@ The Lua script below loads the `wezterm` module and stores it in the `wezterm` v
 ```Lua
 local wezterm = require("wezterm")
 ```
+
+<!-- CC0 1.0 UNIVERSAL. NO RIGHTS RESERVED. USE AT YOUR OWN RISK, NO WARRANTY. -->
