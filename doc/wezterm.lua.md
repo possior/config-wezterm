@@ -43,6 +43,9 @@ return config
 
 以下のLuaスクリプトは、`colors`設定で色彩を設定する。
 
+- WezTerm公式説明書：[`colors`](https://wezterm.org/config/lua/config/colors.html)。
+- WezTerm公式説明書：[`Colors & Appearance`](https://wezterm.org/config/appearance.html)。
+
 ```Lua
 local colors = {}
 colors.ansi = {"#000000", "#005700", "#006300", "#006F00", "#007B00", "#008700", "#009300", "#009F00"}
@@ -94,6 +97,9 @@ return config
 ```
 
 The Lua script below configures the colors in the setting `colors`.
+
+- WezTerm official document: [`colors`](https://wezterm.org/config/lua/config/colors.html).
+- WezTerm official document: [`Colors & Appearance`](https://wezterm.org/config/appearance.html).
 
 ```Lua
 local colors = {}
