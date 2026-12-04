@@ -2,4 +2,16 @@
 
 # WezTerm説明書
 
+以下のLuaスクリプトは、`wezterm`モジュールを読み込み、それを`wezterm`変数に格納する。
+
+```Lua
+local wezterm = require("wezterm")
+```
+
 # WezTerm Document
+
+The Lua script below loads the `wezterm` module and stores it in the `wezterm` variable.
+
+```Lua
+local wezterm = require("wezterm")
+```
