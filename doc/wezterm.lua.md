@@ -9,7 +9,7 @@ WezTermは標準で`$HOME/.config/wezterm/wezterm.lua`ファイルを設定フ�
 以下のLuaスクリプトは、`src`ディレクトリ内の`wezterm.lua`設定ファイルを読み込み、それを`config`変数に格納して、これを出力する。
 
 ```Lua
-local config = require 'src.wezterm'
+local config = require("src.wezterm")
 return config
 ```
 
@@ -40,7 +40,7 @@ WezTerm loads the `$HOME/.config/wezterm/wezterm.lua` file as the configuration 
 The Lua script below loads the `wezterm.lua` configuration file in the `src` directory, stores its contents in the `config` variable, and outputs it.
 
 ```Lua
-local config = require 'src.wezterm'
+local config = require("src.wezterm")
 return config
 ```
 
