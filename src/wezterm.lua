@@ -2,24 +2,14 @@ local wezterm = require("wezterm")
 local action = wezterm.action
 
 local config = wezterm.config_builder()
-local ansi_dark = {"#000000", "#006300", "#006F00", "#007B00", "#008700", "#009300", "#009F00", "#00AB00"}
-local brights_dark = {"#000000", "#00B700", "#00C300", "#00CF00", "#00DB00", "#00E700", "#00F300", "#00FF00"}
-local ansi_light = {"#FFFFFF", "#009C00", "#009000", "#008400", "#007800", "#006C00", "#006000", "#005400"}
-local brights_light = {"#FFFFFF", "#004800", "#003C00", "#003000", "#002400", "#001800", "#000C00", "#000000"}
-local ansi = ansi_dark
-local brights = brights_dark
+
+local colors = {}
+colors.ansi = {"#000000", "#001F00", "#002F00", "#003F00", "#004F00", "#005F00", "#006F00", "#007F00"}
+colors.brights = {"#008F00", "#009F00", "#00AF00", "#00BF00", "#00CF00", "#00DF00", "#00EF00", "#00FF00"}
+config.colors = colors
 
 config.automatically_reload_config = true
-config.colors = {}
-config.colors.ansi = ansi
-config.colors.background = ansi[1]
-config.colors.brights = brights
-config.colors.cursor_bg = brights[2]
-config.colors.cursor_border = brights[2]
-config.colors.cursor_fg = brights[1]
-config.colors.foreground = ansi[8]
-config.colors.selection_bg = brights[2]
-config.colors.selection_fg = brights[1]
+
 config.font = wezterm.font_with_fallback({"Liberation Mono", "IPAexGothic", "Symbols Nerd Font Mono"})
 config.wayland_window_background_blur = true
 config.use_ime = true
