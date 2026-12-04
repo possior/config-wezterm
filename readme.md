@@ -39,7 +39,7 @@ cd "$HOME/.config/wezterm"; chmod +x installer.sh; ./installer.sh
 
 | 版本号 | 統一資源位置指定子 |
 | :---: | :--- |
-| `01.02` | [リポジトリ](https://github.com/possior/config-wezterm/tree/ver.01.02.02/)、[リリース](https://github.com/possior/config-wezterm/releases/tag/ver.01.02.01/) |
+| `01.02` | [リポジトリ](https://github.com/possior/config-wezterm/tree/ver.01.02.03/)、[リリース](https://github.com/possior/config-wezterm/releases/tag/ver.01.02.01/) |
 | `01.01` | [リポジトリ](https://github.com/possior/config-wezterm/tree/ver.01.01.05/)、[リリース](https://github.com/possior/config-wezterm/releases/tag/ver.01.01.05/) |
 
 ## 利用許諾
@@ -85,7 +85,7 @@ cd "$HOME/.config/wezterm"; chmod +x installer.sh; ./installer.sh
 
 | Version Number | Uniform Resource Locator |
 | :---: | :--- |
-| `01.02` | [repository](https://github.com/possior/config-wezterm/tree/ver.01.02.02/), [release](https://github.com/possior/config-wezterm/releases/tag/ver.01.02.01/) |
+| `01.02` | [repository](https://github.com/possior/config-wezterm/tree/ver.01.02.03/), [release](https://github.com/possior/config-wezterm/releases/tag/ver.01.02.01/) |
 | `01.01` | [repository](https://github.com/possior/config-wezterm/tree/ver.01.01.05/), [release](https://github.com/possior/config-wezterm/releases/tag/ver.01.01.05/) |
 
 ## License
