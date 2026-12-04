@@ -2,14 +2,14 @@ local wezterm = require("wezterm")
 local action = wezterm.action
 local config = wezterm.config_builder()
 
+config.automatically_reload_config = true
+
 local colors = {}
 colors.ansi = {"#000000", "#005700", "#006300", "#006F00", "#007B00", "#008700", "#009300", "#009F00"}
 colors.brights = {"#00AB00", "#00B700", "#00C300", "#00CF00", "#00DB00", "#00E700", "#00F300", "#00FF00"}
 colors.background = colors.ansi[1]
 colors.foreground = colors.brights[8]
 config.colors = colors
-
-config.automatically_reload_config = true
 
 config.font = wezterm.font_with_fallback({"Liberation Mono", "IPAexGothic", "Symbols Nerd Font Mono"})
 config.wayland_window_background_blur = true
