@@ -33,6 +33,8 @@ local action = wezterm.action
 
 以下のLuaスクリプトは、設定構築オブジェクトを`config`変数に格納する。最後にその`config`変数を出力する。
 
+- WezTerm公式説明書：[`wezterm.config_builder()`](https://wezterm.org/config/lua/wezterm/config_builder.html)
+
 ```Lua
 local config = wezterm.config_builder()
 -- WezTermの設定を設定構築オブジェクトに入力する。
@@ -71,6 +73,8 @@ local action = wezterm.action
 ```
 
 The Lua script below stores the configuration builder object in the `config` variable. It outputs the `config` variable at the end.
+
+- WezTerm official document: [`wezterm.config_builder()`](https://wezterm.org/config/lua/wezterm/config_builder.html)
 
 ```Lua
 local config = wezterm.config_builder()
