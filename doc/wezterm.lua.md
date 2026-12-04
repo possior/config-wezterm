@@ -2,7 +2,7 @@
 
 # WezTerm説明書
 
-以下のLuaスクリプトは、`wezterm`モジュールを読み込み、それを`wezterm`変数に格納する。
+以下のLuaスクリプトは、`wezterm`モジュールを読み込み、それを`wezterm`変数に格納する。`wezterm`モジュールを読み込むことで、設定ファイルからWezTermの設定を管理できるようになる。
 
 ```Lua
 local wezterm = require("wezterm")
@@ -10,7 +10,7 @@ local wezterm = require("wezterm")
 
 # WezTerm Document
 
-The Lua script below loads the `wezterm` module and stores it in the `wezterm` variable.
+The Lua script below loads the `wezterm` module and stores it in the `wezterm` variable. By loading the `wezterm` module, you can control the WezTerm configuration from your configuration file.
 
 ```Lua
 local wezterm = require("wezterm")
