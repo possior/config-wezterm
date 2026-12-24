@@ -11,7 +11,7 @@ colors.background = colors.ansi[1]
 colors.foreground = colors.brights[8]
 config.colors = colors
 
-config.font = wezterm.font_with_fallback({"Liberation Mono", "IPAexGothic", "Symbols Nerd Font Mono"})
+config.font = wezterm.font_with_fallback({"Liberation Mono", "IPAexGothic", "Source Han Sans CN", "Symbols Nerd Font Mono"})
 config.wayland_window_background_blur = true
 config.use_ime = true
 config.window_background_opacity = 0.7
